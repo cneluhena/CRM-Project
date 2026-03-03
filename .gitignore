@@ -1,0 +1,8 @@
+backend/.venv/
+
+# Ignore environment files
+backend/.env
+frontend/.env
+__pycache__/
+*.py[cod]
+*.pyo
